@@ -1,4 +1,17 @@
 const swLinks = [ 
+    {
+      text: "Do The Gods Light The Fire in our Hearts? [Porridge Magazine]",
+      url: " https://porridgemagazine.com/2026/11/18/fiction-do-the-gods-light-the-fire-in-our-hearts-aimee-keeble/",
+    },
+    {
+      text: "BRUCE WILLIS [House of Vlad press]",
+      url: "https://houseofvladpress.com/suburban-spunk",
+    },
+       {
+      text: "King of America [Behemoth Magazine]",
+      url: "https://www.behemothmagazine.com/issue-2/aimee-keeble",
+    },
+
    {
     text: "What We Share [Basilisk Tree]",
     url: "https://basilisktree.com/-v3i2-keeble",
